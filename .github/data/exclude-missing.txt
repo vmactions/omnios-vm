@@ -16,6 +16,10 @@
             arch: loongarch64
           - release: "r151046"
             arch: armv7
+          - release: "r151046"
+            arch: powerpc
+          - release: "r151046"
+            arch: alpha
           - release: "r151048"
             arch: aarch64
           - release: "r151048"
@@ -34,6 +38,10 @@
             arch: loongarch64
           - release: "r151048"
             arch: armv7
+          - release: "r151048"
+            arch: powerpc
+          - release: "r151048"
+            arch: alpha
           - release: "r151050"
             arch: aarch64
           - release: "r151050"
@@ -52,6 +60,10 @@
             arch: loongarch64
           - release: "r151050"
             arch: armv7
+          - release: "r151050"
+            arch: powerpc
+          - release: "r151050"
+            arch: alpha
           - release: "r151052"
             arch: aarch64
           - release: "r151052"
@@ -70,6 +82,10 @@
             arch: loongarch64
           - release: "r151052"
             arch: armv7
+          - release: "r151052"
+            arch: powerpc
+          - release: "r151052"
+            arch: alpha
           - release: "r151054"
             arch: aarch64
           - release: "r151054"
@@ -88,6 +104,10 @@
             arch: loongarch64
           - release: "r151054"
             arch: armv7
+          - release: "r151054"
+            arch: powerpc
+          - release: "r151054"
+            arch: alpha
           - release: "r151054-build"
             arch: aarch64
           - release: "r151054-build"
@@ -106,6 +126,10 @@
             arch: loongarch64
           - release: "r151054-build"
             arch: armv7
+          - release: "r151054-build"
+            arch: powerpc
+          - release: "r151054-build"
+            arch: alpha
           - release: "r151056"
             arch: aarch64
           - release: "r151056"
@@ -124,6 +148,10 @@
             arch: loongarch64
           - release: "r151056"
             arch: armv7
+          - release: "r151056"
+            arch: powerpc
+          - release: "r151056"
+            arch: alpha
           - release: "r151056-build"
             arch: aarch64
           - release: "r151056-build"
@@ -142,6 +170,10 @@
             arch: loongarch64
           - release: "r151056-build"
             arch: armv7
+          - release: "r151056-build"
+            arch: powerpc
+          - release: "r151056-build"
+            arch: alpha
           - release: "r151058"
             arch: aarch64
           - release: "r151058"
@@ -160,6 +192,10 @@
             arch: loongarch64
           - release: "r151058"
             arch: armv7
+          - release: "r151058"
+            arch: powerpc
+          - release: "r151058"
+            arch: alpha
           - release: "r151058-build"
             arch: aarch64
           - release: "r151058-build"
@@ -178,6 +214,10 @@
             arch: loongarch64
           - release: "r151058-build"
             arch: armv7
+          - release: "r151058-build"
+            arch: powerpc
+          - release: "r151058-build"
+            arch: alpha
           - release: "r151060"
             arch: aarch64
           - release: "r151060"
@@ -196,6 +236,10 @@
             arch: loongarch64
           - release: "r151060"
             arch: armv7
+          - release: "r151060"
+            arch: powerpc
+          - release: "r151060"
+            arch: alpha
           - release: "r151060-build"
             arch: aarch64
           - release: "r151060-build"
@@ -214,3 +258,7 @@
             arch: loongarch64
           - release: "r151060-build"
             arch: armv7
+          - release: "r151060-build"
+            arch: powerpc
+          - release: "r151060-build"
+            arch: alpha

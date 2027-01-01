@@ -383,7 +383,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -797,7 +797,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -1274,7 +1274,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -1413,7 +1413,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}', 'tar') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         mem: 4096
         debug: true
@@ -1480,7 +1480,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}', '9p') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         mem: 4096
         debug: true
@@ -1832,7 +1832,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1953,7 +1953,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in OmniOS
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -2035,7 +2035,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in OmniOS
       continue-on-error: true
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -2127,7 +2127,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in OmniOS
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -2175,7 +2175,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -2310,7 +2310,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         mem: 4096
         debug: true
@@ -2379,7 +2379,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         mem: 4096
         debug: true
@@ -2466,7 +2466,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         mem: 4096
         debug: true
@@ -2534,7 +2534,7 @@ jobs:
     - name: Test in OmniOS
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         mem: 4096
         debug: true
@@ -2615,7 +2615,7 @@ jobs:
     - name: Test in OmniOS
       id: testerr
       continue-on-error: true
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -2661,7 +2661,7 @@ jobs:
     - name: Test in OmniOS
       id: testpass
       continue-on-error: true
-      uses: vmactions/omnios-vm@8b540fdf64ad552f6925066513d22370fdb0d2e8
+      uses: vmactions/omnios-vm@159c69b49cef2db3527c6814b56a4dce165ba25a
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
